@@ -41,7 +41,6 @@ function App() {
     async function checkClipboard() {
       try {
         const text = await readText();
-
         const normalizedText = text?.trim();
 
         if (
